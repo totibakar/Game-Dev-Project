@@ -3148,7 +3148,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: glass.004
-    second: {fileID: 2100000, guid: eb8ff2e5b82c18441a7f63020a488a90, type: 2}
+    second: {fileID: 2100000, guid: 643d3a4bba6e2274a9b42a7371485e65, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -3748,12 +3748,12 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: material.001
-    second: {fileID: 2100000, guid: a8784288a994b9d4ebf5900700f7f8c2, type: 2}
+    second: {fileID: 2100000, guid: 2fb47f46eb9fc734b83317f739fda015, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: material.002
-    second: {fileID: 2100000, guid: b1f1f883bd73ce142b49593dbc2bf826, type: 2}
+    second: {fileID: 2100000, guid: 136116a60d6eed14fa8fa69932465e50, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -5191,7 +5191,7 @@ ModelImporter:
     second: {fileID: 2800000, guid: eb5d1fb0b2e632d4ea9ad1b134e64162, type: 3}
   materials:
     materialImportMode: 2
-    materialName: 0
+    materialName: 1
     materialSearch: 1
     materialLocation: 1
     searchTexturesGlobally: 0
