@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -7,6 +8,7 @@ public static class DoorAutoSetupEditor
     private const string OpenDoorClipPath = "Assets/Project Folder/Audio/Interior Audio/OpenDoor.mp3";
     private const string CloseDoorClipPath = "Assets/Project Folder/Audio/Interior Audio/CloseDoor.mp3";
     private const string TriggerChildName = "DoorInteractTrigger";
+    private const float DoubleDoorPairDistance = 2.5f;
 
     [MenuItem("Tools/Setup School Doors")]
     public static void SetupSchoolDoors()
@@ -24,7 +26,7 @@ public static class DoorAutoSetupEditor
         }
 
         GameObject[] allObjects = Object.FindObjectsByType<GameObject>(FindObjectsInactive.Include, FindObjectsSortMode.None);
-        int configuredCount = 0;
+        List<ProceduralDoor> configuredDoors = new List<ProceduralDoor>();
 
         foreach (GameObject go in allObjects)
         {
@@ -57,23 +59,89 @@ public static class DoorAutoSetupEditor
                 door = Undo.AddComponent<ProceduralDoor>(go);
             }
 
-            Undo.RecordObject(door, "Assign Door Audio Clips");
+            Undo.RecordObject(door, "Configure School Door");
             if (openClip != null) door.doorOpenClip = openClip;
             if (closeClip != null) door.doorCloseClip = closeClip;
+
+            if (IsRightNamedDoor(objName))
+            {
+                door.hingeSide = ProceduralDoor.HingeSide.Right;
+            }
+            else
+            {
+                door.hingeSide = ProceduralDoor.HingeSide.Left;
+            }
 
             EnsureInteractionTrigger(go);
 
             EditorUtility.SetDirty(door);
             EditorUtility.SetDirty(go);
-            configuredCount++;
+            configuredDoors.Add(door);
         }
 
-        if (configuredCount > 0)
+        AssignDoubleDoorHingeSides(configuredDoors);
+
+        if (configuredDoors.Count > 0)
         {
             EditorSceneManager.MarkAllScenesDirty();
         }
 
-        Debug.Log($"[DoorAutoSetup] Configured {configuredCount} door(s) in the scene.");
+        Debug.Log($"[DoorAutoSetup] Configured {configuredDoors.Count} door(s) in the scene.");
+    }
+
+    private static bool IsRightNamedDoor(string name)
+    {
+        return name.Contains("Right") || name.EndsWith("_R") || name.EndsWith("2");
+    }
+
+    private static void AssignDoubleDoorHingeSides(List<ProceduralDoor> doors)
+    {
+        HashSet<ProceduralDoor> paired = new HashSet<ProceduralDoor>();
+
+        for (int i = 0; i < doors.Count; i++)
+        {
+            ProceduralDoor a = doors[i];
+            if (paired.Contains(a)) continue;
+
+            for (int j = i + 1; j < doors.Count; j++)
+            {
+                ProceduralDoor b = doors[j];
+                if (paired.Contains(b)) continue;
+
+                float dist = Vector3.Distance(a.transform.position, b.transform.position);
+                if (dist > DoubleDoorPairDistance) continue;
+
+                // Check if they face roughly the same direction
+                if (Vector3.Dot(a.transform.forward, b.transform.forward) < 0.7f) continue;
+
+                paired.Add(a);
+                paired.Add(b);
+
+                // Respect explicit Right naming if present
+                if (IsRightNamedDoor(b.gameObject.name) && !IsRightNamedDoor(a.gameObject.name))
+                {
+                    a.hingeSide = ProceduralDoor.HingeSide.Left;
+                    b.hingeSide = ProceduralDoor.HingeSide.Right;
+                }
+                else if (IsRightNamedDoor(a.gameObject.name) && !IsRightNamedDoor(b.gameObject.name))
+                {
+                    a.hingeSide = ProceduralDoor.HingeSide.Right;
+                    b.hingeSide = ProceduralDoor.HingeSide.Left;
+                }
+                else
+                {
+                    // Otherwise assign based on relative position along the door's horizontal axis
+                    Vector3 delta = b.transform.position - a.transform.position;
+                    bool bIsGreater = Mathf.Abs(delta.x) >= Mathf.Abs(delta.z) ? delta.x > 0f : delta.z > 0f;
+                    a.hingeSide = bIsGreater ? ProceduralDoor.HingeSide.Left : ProceduralDoor.HingeSide.Right;
+                    b.hingeSide = bIsGreater ? ProceduralDoor.HingeSide.Right : ProceduralDoor.HingeSide.Left;
+                }
+
+                EditorUtility.SetDirty(a);
+                EditorUtility.SetDirty(b);
+                break;
+            }
+        }
     }
 
     private static void EnsureInteractionTrigger(GameObject doorObj)
@@ -106,7 +174,6 @@ public static class DoorAutoSetupEditor
         if (physicalCol != null)
         {
             triggerCol.center = physicalCol.center;
-            // Pad width/depth slightly so raycasts hit easily without blocking movement
             triggerCol.size = new Vector3(
                 physicalCol.size.x * 1.25f + 0.3f,
                 physicalCol.size.y * 1.05f,

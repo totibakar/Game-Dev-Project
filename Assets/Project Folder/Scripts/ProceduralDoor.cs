@@ -12,11 +12,18 @@ public class ProceduralDoor : MonoBehaviour
         ClassroomDoor
     }
 
+    public enum HingeSide
+    {
+        Left,
+        Right
+    }
+
     [Header("Door Identity")]
     [Tooltip("Leave as AutoDetectByName to automatically match 'Enter Door', 'Exit Door', 'Locked Door', or any other name as ClassroomDoor.")]
     public DoorType doorType = DoorType.AutoDetectByName;
 
     [Header("Swing Animation")]
+    public HingeSide hingeSide = HingeSide.Left;
     public float openAngle = 90f;
     public float openSpeed = 3f;
     public float slamSpeed = 10f;
@@ -46,8 +53,6 @@ public class ProceduralDoor : MonoBehaviour
 
     void Awake()
     {
-        ComputeHingePoint();
-
         audioSource = GetComponent<AudioSource>();
         if (audioSource == null)
         {
@@ -59,32 +64,37 @@ public class ProceduralDoor : MonoBehaviour
         ResolveDoorType();
     }
 
+    void Start()
+    {
+        ComputeHingePoint();
+
+        if (SchoolDoorManager.instance != null)
+        {
+            SchoolDoorManager.instance.RegisterDoor(this);
+        }
+    }
+
     private void ComputeHingePoint()
     {
         Renderer rend = GetComponentInChildren<Renderer>();
         if (rend != null)
         {
             Bounds b = rend.bounds;
+            bool useMax = hingeSide == HingeSide.Right;
             if (b.size.x >= b.size.z)
             {
-                hingePoint = new Vector3(b.min.x, b.center.y, b.center.z);
+                float x = useMax ? b.max.x : b.min.x;
+                hingePoint = new Vector3(x, b.center.y, b.center.z);
             }
             else
             {
-                hingePoint = new Vector3(b.center.x, b.center.y, b.min.z);
+                float z = useMax ? b.max.z : b.min.z;
+                hingePoint = new Vector3(b.center.x, b.center.y, z);
             }
         }
         else
         {
             hingePoint = transform.position;
-        }
-    }
-
-    void Start()
-    {
-        if (SchoolDoorManager.instance != null)
-        {
-            SchoolDoorManager.instance.RegisterDoor(this);
         }
     }
 
@@ -198,9 +208,14 @@ public class ProceduralDoor : MonoBehaviour
 
     public void OpenDoor()
     {
+        if (Mathf.Abs(currentAngle) < 0.01f)
+        {
+            ComputeHingePoint();
+        }
         isOpen = true;
         PlayClip(doorOpenClip);
-        StartSwing(openAngle, openSpeed);
+        float targetAngle = hingeSide == HingeSide.Right ? -openAngle : openAngle;
+        StartSwing(targetAngle, openSpeed);
     }
 
     public void CloseDoor(float speed)
