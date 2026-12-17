@@ -10,6 +10,8 @@ public class SchoolDoorManager : MonoBehaviour
     public GameObject level1Exterior;
     public GameObject level2Interior;
     public MonoBehaviour herobrineStalker;
+    [Tooltip("If true, disables herobrineStalker upon entering the school. Leave false to keep stalker active inside.")]
+    public bool disableStalkerOnEnter = false;
 
     [Header("First Floor Entry Settings")]
     [Tooltip("Delay in seconds after stepping onto First Floor before Enter Door slams shut.")]
@@ -66,7 +68,7 @@ public class SchoolDoorManager : MonoBehaviour
 
         HasEnteredSchool = true;
 
-        if (herobrineStalker != null)
+        if (disableStalkerOnEnter && herobrineStalker != null)
         {
             herobrineStalker.enabled = false;
         }

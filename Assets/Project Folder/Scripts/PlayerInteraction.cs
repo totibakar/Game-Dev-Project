@@ -13,6 +13,13 @@ public class PlayerInteraction : MonoBehaviour
 
     void Update()
     {
+        // Prevent interacting while dialog is open or on the exact frame it was closed with E
+        if (DialogManager.instance != null &&
+            (DialogManager.instance.IsDialogActive || Time.frameCount <= DialogManager.instance.LastClosedFrame))
+        {
+            return;
+        }
+
         UpdateLookTarget();
 
         if (Input.GetKeyDown(KeyCode.E))

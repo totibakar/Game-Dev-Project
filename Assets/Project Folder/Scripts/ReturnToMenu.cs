@@ -15,7 +15,7 @@ public class ReturnToMenu : MonoBehaviour
         }
     }
 
-    void ReturnToMainScreen()
+    public void ReturnToMainScreen()
     {
         // Unlock cursor before switching to menu
         Cursor.lockState = CursorLockMode.None;

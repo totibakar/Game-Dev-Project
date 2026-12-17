@@ -12,6 +12,17 @@ public class NoteManager : MonoBehaviour
 
     [Header("Objective UI")]
     public TextMeshProUGUI objectiveText; // Drag your ObjectiveText component here
+    public string initialObjectiveText = "Find and read the scattered notes";
+    public string completedObjectiveText = "Enter the School Building NOW!";
+
+    [Header("Dialog Messages")]
+    [TextArea(2, 4)]
+    public string introDialogMessage = "I wonder what secrets I could discover in a place like this. I heard that there are missing notes that tells us stories of this place scattered around the grounds! (Press E)";
+    [TextArea(2, 4)]
+    public string completedDialogMessage = "I think that's all the notes there are here. Maybe I can find some more inside the school building. There's only one way to find out! (Press E)";
+
+    public bool IsEscapeObjectiveActive { get; private set; } = false;
+    private bool enableEscapeOnComplete = false;
 
     void Awake()
     {
@@ -28,9 +39,36 @@ public class NoteManager : MonoBehaviour
 
     void TriggerIntroDialog()
     {
-        if (DialogManager.instance != null)
+        if (DialogManager.instance != null && !string.IsNullOrEmpty(introDialogMessage))
         {
-            DialogManager.instance.ShowDialog("I wonder what secrets I could discover in a place like this. I heard that there are missing notes that tells us stories of this place scattered around the grounds! (Press E)");
+            DialogManager.instance.ShowDialog(introDialogMessage);
+        }
+    }
+
+    /// <summary>
+    /// Resets note progress for a new gameplay phase (e.g. entering the school interior).
+    /// </summary>
+    public void StartNewPhase(
+        int newTotalNotesNeeded,
+        string newActiveObjective,
+        string newCompletedObjective,
+        string entryDialog = "",
+        string newCompletedDialog = "",
+        bool enablesEscapeOnComplete = true)
+    {
+        notesCollected = 0;
+        totalNotesNeeded = Mathf.Max(1, newTotalNotesNeeded);
+        initialObjectiveText = newActiveObjective;
+        completedObjectiveText = newCompletedObjective;
+        completedDialogMessage = newCompletedDialog;
+        enableEscapeOnComplete = enablesEscapeOnComplete;
+        IsEscapeObjectiveActive = false;
+
+        UpdateUI();
+
+        if (DialogManager.instance != null && !string.IsNullOrEmpty(entryDialog))
+        {
+            DialogManager.instance.ShowDialog(entryDialog);
         }
     }
 
@@ -41,13 +79,22 @@ public class NoteManager : MonoBehaviour
 
         if (notesCollected >= totalNotesNeeded)
         {
-            Debug.Log("All notes collected! School doors are now unlocked.");
-            // Trigger door unlock state here
+            Debug.Log("All notes collected for current phase!");
+
+            bool inSchoolInterior = SchoolDoorManager.instance != null && SchoolDoorManager.instance.HasEnteredSchool;
+            if (enableEscapeOnComplete || inSchoolInterior)
+            {
+                IsEscapeObjectiveActive = true;
+                if (SchoolDoorManager.instance != null)
+                {
+                    SchoolDoorManager.instance.MarkFinalNoteCollected();
+                }
+            }
 
             // --- POST-COLLECTION DIALOG TRIGGER ---
-            if (DialogManager.instance != null)
+            if (DialogManager.instance != null && !string.IsNullOrEmpty(completedDialogMessage))
             {
-                DialogManager.instance.ShowDialog("I think that's all the notes there are here. Maybe I can find some more inside the school building. There's only one way to find out! (Press E)");
+                DialogManager.instance.ShowDialog(completedDialogMessage);
             }
         }
     }
@@ -56,12 +103,7 @@ public class NoteManager : MonoBehaviour
     {
         if (noteCounterText != null)
         {
-            noteCounterText.text = $"\nNotes: {notesCollected}/{totalNotesNeeded}";
-        }
-
-        if (noteCounterText != null)
-        {
-            noteCounterText.text = $"\nNotes: {notesCollected}/{totalNotesNeeded}";
+            noteCounterText.text = $"\nNotes Read: {notesCollected}/{totalNotesNeeded}";
         }
 
         // Update objective description when all notes are gathered
@@ -69,11 +111,11 @@ public class NoteManager : MonoBehaviour
         {
             if (notesCollected >= totalNotesNeeded)
             {
-                objectiveText.text = "Enter the School Building NOW!";
+                objectiveText.text = completedObjectiveText;
             }
             else
             {
-                objectiveText.text = "Find the scattered notes";
+                objectiveText.text = initialObjectiveText;
             }
         }
     }

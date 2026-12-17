@@ -62,6 +62,7 @@ public class HerobrineStalker : MonoBehaviour
     void Update()
     {
         if (!isGhostActiveState || hasJumpscared) return;
+        if (DialogManager.instance != null && DialogManager.instance.IsDialogActive) return;
 
         // 1. Face player
         Vector3 lookDirection = playerCamera.position - transform.position;
@@ -113,7 +114,7 @@ public class HerobrineStalker : MonoBehaviour
             float waitTime = Random.Range(minSpawnDelay, maxSpawnDelay);
             yield return new WaitForSeconds(waitTime);
 
-            if (!isGhostActiveState && !hasJumpscared)
+            if (!isGhostActiveState && !hasJumpscared && (DialogManager.instance == null || !DialogManager.instance.IsDialogActive))
             {
                 TryTeleportAndSpawn();
             }
@@ -156,6 +157,8 @@ public class HerobrineStalker : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
+        if (DialogManager.instance != null && DialogManager.instance.IsDialogActive) return;
+
         if (other.CompareTag("Player") || other.GetComponentInParent<FPS_Move>() != null)
         {
             if (!hasJumpscared)

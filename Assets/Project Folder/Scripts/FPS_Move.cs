@@ -38,7 +38,6 @@ public class FPS_Move : MonoBehaviour
 
     void Update()
     {
-        if (Time.timeScale == 0f) return;
         if (Camera.main == null) return;
 
         // --- 1. MOUSE LOOK ---
