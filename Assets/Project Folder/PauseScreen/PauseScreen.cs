@@ -1,38 +1,54 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PauseScreen : MonoBehaviour
 {
-    public GameObject pausePanel; // This matches your Inspector slot
+    public GameObject pausePanel;
     private bool isPaused = false;
+
+    void Start()
+    {
+        if (pausePanel != null) pausePanel.SetActive(false);
+        Time.timeScale = 1f;
+        isPaused = false;
+    }
 
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             if (isPaused)
-            {
                 Resume();
-            }
             else
-            {
                 Pause();
-            }
         }
     }
 
     void Pause()
     {
-        pausePanel.SetActive(true); // <-- THIS turns the menu on!
+        if (pausePanel != null) pausePanel.SetActive(true);
         Time.timeScale = 0f;
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
         isPaused = true;
         Debug.Log("Game paused");
     }
 
     public void Resume()
     {
-        pausePanel.SetActive(false); // <-- THIS turns the menu off!
+        if (pausePanel != null) pausePanel.SetActive(false);
         Time.timeScale = 1f;
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
         isPaused = false;
         Debug.Log("Game continued");
+    }
+
+    public void ExitToMainMenu()
+    {
+        Time.timeScale = 1f;
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+        SceneManager.LoadScene("Main Menu");
     }
 }
