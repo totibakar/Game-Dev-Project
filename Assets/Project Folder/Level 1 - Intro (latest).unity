@@ -814,6 +814,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 2
+  noteContent: A faded note...
 --- !u!4 &187073718 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
@@ -858,6 +859,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 4
+  noteContent: A faded note...
 --- !u!4 &253948494 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
@@ -1826,6 +1828,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 1
+  noteContent: A faded note...
 --- !u!65 &666309396
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2122,6 +2125,107 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.4326477, y: 2.2368212, z: 1}
   m_Center: {x: -0.002456665, y: 1.0298729, z: 0}
+--- !u!1001 &802999917
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5410252015023596966, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_Name
+      value: PauseScreen
+      objectReference: {fileID: 0}
+    - target: {fileID: 5410252015023596966, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
 --- !u!1 &812244135
 GameObject:
   m_ObjectHideFlags: 0
@@ -3920,6 +4024,14 @@ MonoBehaviour:
   notesCollected: 0
   totalNotesNeeded: 4
   objectiveText: {fileID: 812244137}
+  initialObjectiveText: Find and read the scattered notes
+  completedObjectiveText: Enter the School Building NOW!
+  introDialogMessage: I wonder what secrets I could discover in a place like this.
+    I heard that there are missing notes that tells us stories of this place scattered
+    around the grounds! (Press E)
+  completedDialogMessage: I think that's all the notes there are here. Maybe I can
+    find some more inside the school building. There's only one way to find out!
+    (Press E)
 --- !u!4 &1743529991
 Transform:
   m_ObjectHideFlags: 0
@@ -3948,6 +4060,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DialogManager
   dialogPanel: {fileID: 1744984393}
+  dimmedBackground: {fileID: 0}
   dialogText: {fileID: 183444060}
   playerMovement: {fileID: 135857797}
 --- !u!1 &1744984393
@@ -4295,6 +4408,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 3
+  noteContent: A faded note...
 --- !u!4 &2003923727 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
@@ -4888,3 +5002,4 @@ SceneRoots:
   - {fileID: 1366955776}
   - {fileID: 831173166}
   - {fileID: 379356686}
+  - {fileID: 802999917}
