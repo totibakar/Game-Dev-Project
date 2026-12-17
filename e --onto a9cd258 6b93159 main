@@ -1,0 +1,60 @@
+[33m91b5084[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m test (without FUCKING prefab)
+[33mfb3af49[m Test
+[33m7663527[m Revert "settings pop-up & credits pop-up"
+[33m8f2607f[m I fucking hate unity (map butuh di setting smoothness, perlu di tambahin obscale, and might be little fix)
+[33m1af99ed[m Updated 3d model, belom 100%, monitor lagi mabok, besok ujian
+[33mb7d1701[m settings pop-up & credits pop-up
+[33m5de328a[m Presentation Version
+[33me5b4ffd[m Updated level 2 (temp)
+[33m14de7bd[m Merge branch 'main' of https://github.com/totibakar/Game-Dev-Project
+[33m188683c[m Interior Design
+[33m8d58f3e[m Testing Occlusion Culling (belom 100%)
+[33md180206[m Fixed note placement and fix FPS_Move on char (harusnya tadi udah tapi jaga jaga)
+[33md6fd0f6[m Merging with forced push
+[33m8e13185[m Merge branch 'main' of https://github.com/totibakar/Game-Dev-Project
+[33m08a9092[m Exterior Fix & Interior Refinements
+[33m3744c5d[m I want to unalive myself (Updated school 3D and some stuff, masih ada beberapa + collider masih belom di edit)
+[33m216b263[m main menu button get bigger on hover
+[33mcd307fe[m loading screen & ganti bg main menu
+[33md897021[m Updated version
+[33m3835fd6[m Added README for Game Description
+[33m4dc8f60[m Added temp 3d model on interior scene
+[33m5ee9796[m Added interior scene, still empty
+[33m605c206[m FINAL DEMO VERSION
+[33m0fabe0b[m Merge branch 'main' of https://github.com/totibakar/Game-Dev-Project
+[33ma2dca1e[m Update GameOverBG.jpg
+[33m7b92403[m idk man im going crazy
+[33mc8fa638[m Finalized Gameplay
+[33mc2cc99a[m Updated pause screen script
+[33m081499c[m Added stuff i dont know what to say anymore
+[33m3306ebd[m Added footstep
+[33m33321a3[m Added Master Files, added audio
+[33m598cb0d[m Update Level 1 - Intro (latest).unity
+[33m24852c3[m Merge branch 'main' of https://github.com/totibakar/Game-Dev-Project
+[33mfc53b5e[m Gameplay Mechanics Implementation
+[33m6478360[m Added Main menu sound
+[33meb41f25[m Added footstep sound
+[33md8a24e9[m Updated Main Branch
+[33mf696fe2[m Updated project save file
+[33m9a86842[m Added car engine sound + script
+[33mdfdf818[m Added ambiance (wind and basin water drop)
+[33md969469[m Added audio folder
+[33m8019e3b[m Updated fence collider, added whipping angel char + animation, more soon
+[33m7f7f5a3[m Updated fence collider, added whipping angel char + animation, more soon
+[33m9b7728c[m Updated school, added vroom vroom, please fix the lighting sorry and thx
+[33mdedaa4a[m Minor fixing regarding materials smoothness, i hope its the final fixing the materials
+[33m0608533[m Minor fixing regarding materials smoothness, i hope its the final fixing the materials
+[33m7a37058[m Resolved merge conflict in puta.unity
+[33mcbc9b24[m Save local progress before merging
+[33me70e4b0[m Minor Bug Fixes for Asset/Material Adjustments
+[33macf7a34[m World Lighting to Night
+[33m219b80a[m Updated school, kurang mobil aja
+[33m2ff2c81[m Added temp building, still need fixing, can be use for doing game mechanics, ignore missing texture/missing mesh, currently fixing it
+[33m512c805[m Added temp school, updated save file, ignore missing textures/materials because still temp
+[33m40fff0d[m temp remove school (switching to blender), updated project save file, messed around with character collider
+[33m626a39d[m Updated 3d char collision (hero_new) + Save file
+[33mabe60ba[m Updated 3d char collision (hero_new)
+[33m8858d0b[m Updated camera movement script, adding school building w/colliders
+[33m6468ecd[m movement
+[33m403c7f4[m baseplate + Main Char
+[33m3e1ac9c[m Initial commit
