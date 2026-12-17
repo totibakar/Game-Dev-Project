@@ -390,7 +390,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'E - Intertact
+  m_text: 'E - Interact
 
     F - Flashlight'
   m_isRightToLeft: 0
