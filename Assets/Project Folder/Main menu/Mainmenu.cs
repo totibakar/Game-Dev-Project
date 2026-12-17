@@ -21,13 +21,28 @@ public class Mainmenu : MonoBehaviour
         }
     }
 
-    //LoadScene
+    // LoadScene
     public void NewGame()
     {
-        SceneManager.LoadScene("Level 1 - Intro (latest)");
+        ProgressBar.nextScene = "Level 1 - Intro (latest)";
+        SceneManager.LoadScene("Loading_Screen");
+    }
+    public void OpenSettings()
+    {
+        SceneManager.LoadScene("SettingsPopUp");
     }
 
-    //Quit
+    public void OpenCredits()
+    {
+        SceneManager.LoadScene("CreditsPopUp");
+    }
+
+    public void ClosePopup()
+    {
+        SceneManager.LoadScene("Main Menu");
+    }
+
+    // Quit
     public void Quit()
     {
         Application.Quit();
