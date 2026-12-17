@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!114 &-4818019357459526919
+--- !u!114 &-3865469775441579127
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
@@ -40,11 +40,11 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _BaseMap:
-        m_Texture: {fileID: 2800000, guid: dce0536c1948e0d4db26c79092cd1090, type: 3}
+        m_Texture: {fileID: 2800000, guid: f50c09c8c5a04cb4788654fd3b475fdc, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
-        m_Texture: {fileID: 2800000, guid: 1417d0edacfd7574e8fcf689813efb5d, type: 3}
+        m_Texture: {fileID: 2800000, guid: 03e4a3021b5703f4baa10e6be7c00e46, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DetailAlbedoMap:
@@ -64,7 +64,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: dce0536c1948e0d4db26c79092cd1090, type: 3}
+        m_Texture: {fileID: 2800000, guid: f50c09c8c5a04cb4788654fd3b475fdc, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:

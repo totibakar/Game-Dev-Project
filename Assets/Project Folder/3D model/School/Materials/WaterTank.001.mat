@@ -27,11 +27,11 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _BaseMap:
-        m_Texture: {fileID: 2800000, guid: e6ac3952f4d481b43bb29c2e1c31e2b4, type: 3}
+        m_Texture: {fileID: 2800000, guid: 1e98a5d646b5439499e54157cf8e5024, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
-        m_Texture: {fileID: 2800000, guid: 1e4b85489da6e2b44bf5c5bb41b47791, type: 3}
+        m_Texture: {fileID: 2800000, guid: ca6e9de0a2708ff4881f130961f2dfb6, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DetailAlbedoMap:
@@ -51,7 +51,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: e6ac3952f4d481b43bb29c2e1c31e2b4, type: 3}
+        m_Texture: {fileID: 2800000, guid: 1e98a5d646b5439499e54157cf8e5024, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
@@ -125,7 +125,7 @@ Material:
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!114 &4833594203044450207
+--- !u!114 &8576764593574663592
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
