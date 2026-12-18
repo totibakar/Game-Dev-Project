@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -14,7 +15,7 @@ public class SchoolDoorManager : MonoBehaviour
     public bool disableStalkerOnEnter = false;
 
     [Header("First Floor Entry Settings")]
-    [Tooltip("Delay in seconds after stepping onto First Floor before Enter Door slams shut.")]
+    [Tooltip("Delay in seconds after stepping onto First Floor before Enter Doors slam shut.")]
     public float doorSlamDelay = 2.0f;
 
     [Header("Exit Door Settings")]
@@ -27,8 +28,8 @@ public class SchoolDoorManager : MonoBehaviour
 
     public bool HasEnteredSchool { get; private set; } = false;
 
-    private ProceduralDoor enterDoor;
-    private ProceduralDoor exitDoor;
+    private readonly List<ProceduralDoor> enterDoors = new List<ProceduralDoor>();
+    private readonly List<ProceduralDoor> exitDoors = new List<ProceduralDoor>();
     private bool entrySequenceStarted = false;
 
     void Awake()
@@ -39,13 +40,21 @@ public class SchoolDoorManager : MonoBehaviour
 
     public void RegisterDoor(ProceduralDoor door)
     {
+        if (door == null) return;
+
         if (door.ResolvedDoorType == ProceduralDoor.DoorType.EnterDoor)
         {
-            enterDoor = door;
+            if (!enterDoors.Contains(door))
+            {
+                enterDoors.Add(door);
+            }
         }
         else if (door.ResolvedDoorType == ProceduralDoor.DoorType.ExitDoor)
         {
-            exitDoor = door;
+            if (!exitDoors.Contains(door))
+            {
+                exitDoors.Add(door);
+            }
         }
     }
 
@@ -59,11 +68,24 @@ public class SchoolDoorManager : MonoBehaviour
 
     private IEnumerator EnterSchoolSequence()
     {
-        yield return new WaitForSeconds(doorSlamDelay);
-
-        if (enterDoor != null)
+        if (doorSlamDelay > 0f)
         {
-            enterDoor.SlamShutAndLock();
+            yield return new WaitForSeconds(doorSlamDelay);
+        }
+
+        int slammedCount = 0;
+        foreach (ProceduralDoor door in enterDoors)
+        {
+            if (door != null)
+            {
+                door.SlamShutAndLock();
+                slammedCount++;
+            }
+        }
+
+        if (slammedCount == 0)
+        {
+            Debug.LogWarning("[SchoolDoorManager] No EnterDoor registered — check that the entrance doors have ProceduralDoor set to EnterDoor.");
         }
 
         HasEnteredSchool = true;
@@ -88,20 +110,31 @@ public class SchoolDoorManager : MonoBehaviour
 
     public bool CanOpenExitDoor(out string lockedReason)
     {
+        ProceduralDoor firstExitDoor = GetFirstExitDoor();
+
         if (!HasEnteredSchool)
         {
-            lockedReason = exitDoor != null ? exitDoor.exitDoorOutsideLockedMessage : "It's locked.";
+            lockedReason = firstExitDoor != null ? firstExitDoor.exitDoorOutsideLockedMessage : "It's locked.";
             return false;
         }
 
         if (requireFinalNoteForExit && !finalNoteCollected)
         {
-            lockedReason = exitDoor != null ? exitDoor.exitDoorFinalNoteLockedMessage : "It's still locked. I need to find the final note inside first.";
+            lockedReason = firstExitDoor != null ? firstExitDoor.exitDoorFinalNoteLockedMessage : "It's still locked. I need to find the final note inside first.";
             return false;
         }
 
         lockedReason = string.Empty;
         return true;
+    }
+
+    private ProceduralDoor GetFirstExitDoor()
+    {
+        foreach (ProceduralDoor door in exitDoors)
+        {
+            if (door != null) return door;
+        }
+        return null;
     }
 
     public void MarkFinalNoteCollected()

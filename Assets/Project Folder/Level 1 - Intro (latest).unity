@@ -325,6 +325,40 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &55001240 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -2441454417199797653, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &55001242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 55001240}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 0}
+  doorCloseClip: {fileID: 0}
+  lockedRattleClip: {fileID: 0}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &74754895
 GameObject:
   m_ObjectHideFlags: 0
@@ -469,6 +503,40 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &110320304 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -9145774664391062699, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &110320306
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 110320304}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 0
+  hingeSide: 0
+  openAngle: -90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!114 &135857797 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5504917018432445360, guid: adc92b33505c2934387fec03c9f081b8, type: 3}
@@ -815,11 +883,383 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 2
   noteContent: A faded note...
+  disableNoteOnInteract: 1
+  hideImmediately: 1
+  noteGlow: {fileID: 0}
+  objectToHide: {fileID: 0}
 --- !u!4 &187073718 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
   m_PrefabInstance: {fileID: 629185001}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &189231570
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -291.788
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 14.124
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -63.604
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9998949
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.014495629
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 1.661
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_CastShadows
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTracingMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LightProbeUsage
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTraceProcedural
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7a28685194e763242b7a37f2ec9bb9d2, type: 2}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTracingAccelStructBuildFlagsOverride
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Name
+      value: Pen, Paper and Inkpot (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1412827137150407991, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1412827137150407991, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.92
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 3794238303833107148, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: -101910754724655915, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: 2204752466313259587, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: 8894091020657247887, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 360165504}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 373666028}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 373666027}
+  m_SourcePrefab: {fileID: 100100000, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+--- !u!1 &194109534 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+  m_PrefabInstance: {fileID: 1803063850}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &194109535
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 194109534}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 4.5674644, y: 5.8441505, z: 1.0236123}
+  m_Center: {x: 2.9047651, y: 2.5655599, z: 0.7057835}
+--- !u!114 &194109536
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 194109534}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7fc4e74fdad42649bdebc3937760f57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NoteItem
+  noteID: 10
+  noteContent: A faded note...
+  disableNoteOnInteract: 1
+  hideImmediately: 1
+  noteGlow: {fileID: 0}
+  objectToHide: {fileID: 0}
+--- !u!4 &194109537 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+  m_PrefabInstance: {fileID: 1803063850}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &227390728 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -4787424376770829970, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &227390730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 227390728}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 0
+  hingeSide: 1
+  openAngle: -90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &246261696
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 246261697}
+  - component: {fileID: 246261699}
+  - component: {fileID: 246261698}
+  m_Layer: 6
+  m_Name: Point Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &246261697
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 246261696}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.78, y: 6.53, z: 0.73}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 279944555}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &246261698
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 246261696}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &246261699
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 246261696}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 2
+  m_Color: {r: 0.85660374, g: 0.7906476, b: 0.36688498, a: 1}
+  m_Intensity: 0.5
+  m_Range: 2
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
 --- !u!1 &253948491 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
@@ -860,11 +1300,166 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 4
   noteContent: A faded note...
+  disableNoteOnInteract: 1
+  hideImmediately: 1
+  noteGlow: {fileID: 0}
+  objectToHide: {fileID: 0}
 --- !u!4 &253948494 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
   m_PrefabInstance: {fileID: 139905041}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &255869268 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -2344687286164071406, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &255869270
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 255869268}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 0}
+  doorCloseClip: {fileID: 0}
+  lockedRattleClip: {fileID: 0}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &279944552 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+  m_PrefabInstance: {fileID: 1361724270}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &279944553
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 279944552}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 4.5674644, y: 5.8441505, z: 1.0236123}
+  m_Center: {x: 2.9047651, y: 2.5655599, z: 0.7057835}
+--- !u!114 &279944554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 279944552}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7fc4e74fdad42649bdebc3937760f57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NoteItem
+  noteID: 7
+  noteContent: A faded note...
+  disableNoteOnInteract: 1
+  hideImmediately: 1
+  noteGlow: {fileID: 0}
+  objectToHide: {fileID: 0}
+--- !u!4 &279944555 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+  m_PrefabInstance: {fileID: 1361724270}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &307200574 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 847305274161965299, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &307200576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 307200574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &338939315 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8982812198424447518, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &338939317
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 338939315}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 3
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &350026322 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1452953811623541673, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
@@ -891,6 +1486,216 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.22173266, y: 0.054316312, z: 0.00000002387813}
   m_Center: {x: 0.053531922, y: 1.7145244e-17, z: 0.0000000036469743}
+--- !u!1 &353071436 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8615091558378072307, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &353071438
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 353071436}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &360165503
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 360165504}
+  - component: {fileID: 360165506}
+  - component: {fileID: 360165505}
+  m_Layer: 6
+  m_Name: Point Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &360165504
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 360165503}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.78, y: 6.53, z: 0.73}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 373666029}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &360165505
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 360165503}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &360165506
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 360165503}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 2
+  m_Color: {r: 0.85660374, g: 0.7906476, b: 0.36688498, a: 1}
+  m_Intensity: 0.5
+  m_Range: 2
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!1 &373666026 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+  m_PrefabInstance: {fileID: 189231570}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &373666027
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 373666026}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 4.5674644, y: 5.8441505, z: 1.0236123}
+  m_Center: {x: 2.9047651, y: 2.5655599, z: 0.7057835}
+--- !u!114 &373666028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 373666026}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7fc4e74fdad42649bdebc3937760f57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NoteItem
+  noteID: 9
+  noteContent: A faded note...
+  disableNoteOnInteract: 1
+  hideImmediately: 1
+  noteGlow: {fileID: 0}
+  objectToHide: {fileID: 0}
+--- !u!4 &373666029 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+  m_PrefabInstance: {fileID: 189231570}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &379356686
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -956,9 +1761,133 @@ PrefabInstance:
     - {fileID: 5960332892104382848, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
     - {fileID: 3848993451787838403, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
     - {fileID: -1612077421381911023, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: -2964103968695287230, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+    - {fileID: 7687685977123713260, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+    - {fileID: -6539133442624160882, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+    - {fileID: -7543659056901135360, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -7420606368504217536, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1407195685}
+    - targetCorrespondingSourceObject: {fileID: -1489875627521871354, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1929942674}
+    - targetCorrespondingSourceObject: {fileID: -39727884833418552, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1543187137}
+    - targetCorrespondingSourceObject: {fileID: -4872313919812259291, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 620425699}
+    - targetCorrespondingSourceObject: {fileID: 6968289575862890849, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 563985296}
+    - targetCorrespondingSourceObject: {fileID: -3063314451258404700, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 753797510}
+    - targetCorrespondingSourceObject: {fileID: -2344687286164071406, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 255869270}
+    - targetCorrespondingSourceObject: {fileID: 6419694297811137853, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 698334871}
+    - targetCorrespondingSourceObject: {fileID: -3489165883211899423, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1164357931}
+    - targetCorrespondingSourceObject: {fileID: -330851538345140094, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 811807937}
+    - targetCorrespondingSourceObject: {fileID: 9149588107095680333, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 594382839}
+    - targetCorrespondingSourceObject: {fileID: 858193381473836802, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1764838012}
+    - targetCorrespondingSourceObject: {fileID: -79802162905579050, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1707786079}
+    - targetCorrespondingSourceObject: {fileID: -2441454417199797653, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 55001242}
+    - targetCorrespondingSourceObject: {fileID: 1366723049059152241, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 758089241}
+    - targetCorrespondingSourceObject: {fileID: 822252936491224768, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 872327959}
+    - targetCorrespondingSourceObject: {fileID: 9019606826510674212, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1551707725}
+    - targetCorrespondingSourceObject: {fileID: -8300255461268336197, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1351995451}
+    - targetCorrespondingSourceObject: {fileID: -1635494373057567298, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 550563859}
+    - targetCorrespondingSourceObject: {fileID: 847305274161965299, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 307200576}
+    - targetCorrespondingSourceObject: {fileID: 6027492438220602636, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 779657704}
+    - targetCorrespondingSourceObject: {fileID: 6212310164204237279, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1265755753}
+    - targetCorrespondingSourceObject: {fileID: 8615091558378072307, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 353071438}
+    - targetCorrespondingSourceObject: {fileID: -7987549077515621063, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2147258981}
+    - targetCorrespondingSourceObject: {fileID: -9145774664391062699, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 110320306}
+    - targetCorrespondingSourceObject: {fileID: -4787424376770829970, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 227390730}
+    - targetCorrespondingSourceObject: {fileID: 4133090349217458982, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1090235566}
+    - targetCorrespondingSourceObject: {fileID: 1796505931008646883, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1438589088}
+    - targetCorrespondingSourceObject: {fileID: -1894274591817989890, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2080800346}
+    - targetCorrespondingSourceObject: {fileID: -4534144851804857470, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1799479177}
+    - targetCorrespondingSourceObject: {fileID: -58406019859590102, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1577414529}
+    - targetCorrespondingSourceObject: {fileID: 2072891806485965299, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1388751776}
+    - targetCorrespondingSourceObject: {fileID: 6729820390154207971, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 588631206}
+    - targetCorrespondingSourceObject: {fileID: -5033288948180003284, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2031433384}
+    - targetCorrespondingSourceObject: {fileID: -7927266063643937461, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1957293309}
+    - targetCorrespondingSourceObject: {fileID: 9173492368164180724, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 706185331}
+    - targetCorrespondingSourceObject: {fileID: 4286369063886523690, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 485490829}
+    - targetCorrespondingSourceObject: {fileID: -5641054787763962726, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2013329789}
+    - targetCorrespondingSourceObject: {fileID: -8442630464921788013, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1404013724}
+    - targetCorrespondingSourceObject: {fileID: -8982812198424447518, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 338939317}
     - targetCorrespondingSourceObject: {fileID: 1094559010302358929, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 650347130}
@@ -984,6 +1913,40 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1614609766}
   m_SourcePrefab: {fileID: 100100000, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+--- !u!1 &485490827 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4286369063886523690, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &485490829
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 485490827}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 3
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &508048860
 GameObject:
   m_ObjectHideFlags: 0
@@ -1121,6 +2084,40 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 508048860}
   m_CullTransparentMesh: 1
+--- !u!1 &550563857 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -1635494373057567298, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &550563859
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 550563857}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &560951946
 GameObject:
   m_ObjectHideFlags: 0
@@ -1250,6 +2247,108 @@ Transform:
   m_Children: []
   m_Father: {fileID: 701173572}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &563985294 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6968289575862890849, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &563985296
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 563985294}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &588631204 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6729820390154207971, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &588631206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 588631204}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 3
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &594382837 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9149588107095680333, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &594382839
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 594382837}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1001 &613294440
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1626,6 +2725,40 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1318569073}
   m_SourcePrefab: {fileID: 100100000, guid: 478282777215e9746ba2c7233bc2a676, type: 3}
+--- !u!1 &620425697 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -4872313919812259291, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &620425699
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 620425697}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1001 &629185001
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1828,7 +2961,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 1
-  noteContent: A faded note...
+  noteContent: '"They called it a ''scholarship program.'' Free tuition, private
+    housing, a fresh start for anyone desperate enough to sign. By the time my parents
+    realized the phone numbers were fake, the bus had already dropped us off in the
+    middle of nowhere."'
+  disableNoteOnInteract: 1
+  hideImmediately: 1
+  noteGlow: {fileID: 0}
+  objectToHide: {fileID: 0}
 --- !u!65 &666309396
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1855,6 +2995,264 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
   m_PrefabInstance: {fileID: 1127175957}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &676343596
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 825260865131143446, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_Name
+      value: PauseScreen
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3733771558356446296, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ec22a3c758f0a1641a8ccaa4ebcd9d88, type: 3}
+--- !u!1 &679687948
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 679687949}
+  - component: {fileID: 679687951}
+  - component: {fileID: 679687950}
+  m_Layer: 6
+  m_Name: Point Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &679687949
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 679687948}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.78, y: 6.53, z: 0.73}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1152099887}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &679687950
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 679687948}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &679687951
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 679687948}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 2
+  m_Color: {r: 0.85660374, g: 0.7906476, b: 0.36688498, a: 1}
+  m_Intensity: 0.5
+  m_Range: 2
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!1 &698334869 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6419694297811137853, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &698334871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 698334869}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 0}
+  doorCloseClip: {fileID: 0}
+  lockedRattleClip: {fileID: 0}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1001 &701173570
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2125,107 +3523,303 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.4326477, y: 2.2368212, z: 1}
   m_Center: {x: -0.002456665, y: 1.0298729, z: 0}
---- !u!1001 &802999917
-PrefabInstance:
+--- !u!1 &706185329 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9173492368164180724, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &706185331
+MonoBehaviour:
   m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 706185329}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 3
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &753797508 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -3063314451258404700, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &753797510
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 753797508}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &758089239 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1366723049059152241, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &758089241
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758089239}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 0}
+  doorCloseClip: {fileID: 0}
+  lockedRattleClip: {fileID: 0}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &779657702 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6027492438220602636, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &779657704
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 779657702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &811807935 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -330851538345140094, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &811807937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 811807935}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &812172070
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 812172071}
+  - component: {fileID: 812172073}
+  - component: {fileID: 812172072}
+  m_Layer: 6
+  m_Name: Point Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &812172071
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 812172070}
   serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 5410252015023596966, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_Name
-      value: PauseScreen
-      objectReference: {fileID: 0}
-    - target: {fileID: 5410252015023596966, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_Pivot.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_Pivot.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_AnchorMax.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_AnchorMin.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6766348481561860963, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 96d59dfa71e5cd444b36fd926c430a3f, type: 3}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.78, y: 6.53, z: 0.73}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 194109537}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &812172072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 812172070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &812172073
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 812172070}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 2
+  m_Color: {r: 0.85660374, g: 0.7906476, b: 0.36688498, a: 1}
+  m_Intensity: 0.5
+  m_Range: 2
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
 --- !u!1 &812244135
 GameObject:
   m_ObjectHideFlags: 0
@@ -2373,7 +3967,7 @@ GameObject:
   m_Component:
   - component: {fileID: 831173166}
   - component: {fileID: 831173165}
-  - component: {fileID: 831173164}
+  - component: {fileID: 831173167}
   m_Layer: 0
   m_Name: SchoolFrontDoor
   m_TagString: Untagged
@@ -2381,19 +3975,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &831173164
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 831173163}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4bf585d5ba90f06468ed908e436ecbfb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SchoolDoorTrigger
-  nextSceneName: Level 2 - Exploration (latest) 1
 --- !u!65 &831173165
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2424,12 +4005,66 @@ Transform:
   m_GameObject: {fileID: 831173163}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: -266.3063, y: 8.647, z: -38.894}
+  m_LocalPosition: {x: -266.3063, y: 8.647, z: -40.352}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!114 &831173167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 831173163}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f5a58f62f25be14aa0326c664ba4f52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SchoolInteriorEntryTrigger
+  interiorNotesNeeded: 6
+  interiorObjectiveText: Find the notes inside the school
+  escapeObjectiveText: Escape back to the gate!
+  entryDialogMessage: The door slammed shut... I need to find the remaining notes
+    inside and get out of here! (Press E)
+  allInteriorNotesDialogMessage: That's all of them! I need to escape back to the
+    gate NOW! (Press E)
+  triggerOnce: 1
+--- !u!1 &872327957 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 822252936491224768, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &872327959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 872327957}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 0}
+  doorCloseClip: {fileID: 0}
+  lockedRattleClip: {fileID: 0}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &898567849
 GameObject:
   m_ObjectHideFlags: 0
@@ -2760,6 +4395,198 @@ MonoBehaviour:
   toggleKey: 102
   fogDensityOn: 0.097
   fogDensityOff: 0.734
+--- !u!1 &1090235564 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4133090349217458982, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1090235566
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1090235564}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 0
+  hingeSide: 1
+  openAngle: -90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1001 &1123245941
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -262.818
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 10.885
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -66.995
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9998949
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.014495629
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 1.661
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_CastShadows
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTracingMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LightProbeUsage
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTraceProcedural
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7a28685194e763242b7a37f2ec9bb9d2, type: 2}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTracingAccelStructBuildFlagsOverride
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Name
+      value: Pen, Paper and Inkpot (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1412827137150407991, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1412827137150407991, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.92
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 3794238303833107148, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: -101910754724655915, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: 2204752466313259587, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: 8894091020657247887, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1567585529}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1501097115}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1501097114}
+  m_SourcePrefab: {fileID: 100100000, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
 --- !u!1001 &1127175957
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3057,6 +4884,89 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1139264371}
   m_CullTransparentMesh: 1
+--- !u!1 &1152099884 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+  m_PrefabInstance: {fileID: 1641243000}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1152099885
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1152099884}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 4.5674644, y: 5.8441505, z: 1.0236123}
+  m_Center: {x: 2.9047651, y: 2.5655599, z: 0.7057835}
+--- !u!114 &1152099886
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1152099884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7fc4e74fdad42649bdebc3937760f57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NoteItem
+  noteID: 6
+  noteContent: A faded note...
+  disableNoteOnInteract: 1
+  hideImmediately: 1
+  noteGlow: {fileID: 0}
+  objectToHide: {fileID: 0}
+--- !u!4 &1152099887 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+  m_PrefabInstance: {fileID: 1641243000}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1164357929 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -3489165883211899423, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1164357931
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1164357929}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &1205197462
 GameObject:
   m_ObjectHideFlags: 0
@@ -3132,6 +5042,76 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1205197462}
   m_CullTransparentMesh: 1
+--- !u!1 &1245965392
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1245965395}
+  - component: {fileID: 1245965394}
+  - component: {fileID: 1245965393}
+  m_Layer: 0
+  m_Name: GateEscape
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1245965393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1245965392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7e49dd7794232547a10a13d33bf4f71, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GateEscapeTrigger
+  thankYouSceneName: thankyou
+  earlyTriggerMessage: I can't leave yet! I still need to find all the notes inside
+    the school. (Press E)
+  reminderCooldown: 5
+--- !u!65 &1245965394
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1245965392}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.8828125, y: 2.375674, z: 10}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &1245965395
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1245965392}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0.7149788, z: -0, w: 0.6991462}
+  m_LocalPosition: {x: -278.5, y: 7.23, z: 64.27}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -91.283, z: 0}
 --- !u!1 &1264113243 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -3653523542378583914, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
@@ -3158,6 +5138,40 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.89415866, y: 0.054316312, z: 0.00000003117208}
   m_Center: {x: 0.00000023841858, y: 0.0000000037252903, z: 0}
+--- !u!1 &1265755751 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6212310164204237279, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1265755753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1265755751}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &1270799612
 GameObject:
   m_ObjectHideFlags: 0
@@ -3266,6 +5280,164 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1001 &1310017194
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -257.097
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 8.347
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -52.804
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0021129944
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.9999978
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -179.758
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_CastShadows
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTracingMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LightProbeUsage
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTraceProcedural
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7a28685194e763242b7a37f2ec9bb9d2, type: 2}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTracingAccelStructBuildFlagsOverride
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Name
+      value: Pen, Paper and Inkpot (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1412827137150407991, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1412827137150407991, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.92
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 3794238303833107148, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: -101910754724655915, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: 2204752466313259587, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: 8894091020657247887, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1683480335}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2111081568}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2111081567}
+  m_SourcePrefab: {fileID: 100100000, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
 --- !u!1 &1318569071 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 478282777215e9746ba2c7233bc2a676, type: 3}
@@ -3456,6 +5628,198 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 2003923725}
   m_SourcePrefab: {fileID: 100100000, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+--- !u!1 &1351995449 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8300255461268336197, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1351995451
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1351995449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1001 &1361724270
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -268.908
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 10.885
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -60.161
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7141497
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.699993
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -88.853
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_CastShadows
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTracingMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LightProbeUsage
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTraceProcedural
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7a28685194e763242b7a37f2ec9bb9d2, type: 2}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTracingAccelStructBuildFlagsOverride
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Name
+      value: Pen, Paper and Inkpot (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1412827137150407991, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1412827137150407991, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.92
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 3794238303833107148, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: -101910754724655915, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: 2204752466313259587, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: 8894091020657247887, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 246261697}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 279944554}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 279944553}
+  m_SourcePrefab: {fileID: 100100000, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
 --- !u!1 &1366955774
 GameObject:
   m_ObjectHideFlags: 0
@@ -3585,6 +5949,40 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1388751774 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2072891806485965299, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1388751776
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388751774}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 2
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &1393143359 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 544157698708355566, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
@@ -3611,6 +6009,74 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.38859874, y: 0.054316312, z: 0.00000003117208}
   m_Center: {x: 0.136965, y: 0.0000000037252903, z: 0.000000059604645}
+--- !u!1 &1404013722 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8442630464921788013, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1404013724
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1404013722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 3
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &1407195683 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7420606368504217536, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1407195685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1407195683}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &1423541962 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -5629209921369699664, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
@@ -3637,6 +6103,40 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.6316347, y: 0.054316312, z: 0.00000003117208}
   m_Center: {x: 0.000000029802322, y: 0.0000000037252903, z: 0.00000023841858}
+--- !u!1 &1438589086 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1796505931008646883, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1438589088
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438589086}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 0
+  hingeSide: 0
+  openAngle: -90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &1486062370
 GameObject:
   m_ObjectHideFlags: 0
@@ -3764,6 +6264,55 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!1 &1501097113 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+  m_PrefabInstance: {fileID: 1123245941}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1501097114
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1501097113}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 4.5674644, y: 5.8441505, z: 1.0236123}
+  m_Center: {x: 2.9047651, y: 2.5655599, z: 0.7057835}
+--- !u!114 &1501097115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1501097113}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7fc4e74fdad42649bdebc3937760f57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NoteItem
+  noteID: 8
+  noteContent: A faded note...
+  disableNoteOnInteract: 1
+  hideImmediately: 1
+  noteGlow: {fileID: 0}
+  objectToHide: {fileID: 0}
+--- !u!4 &1501097116 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+  m_PrefabInstance: {fileID: 1123245941}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1535152821
 GameObject:
   m_ObjectHideFlags: 0
@@ -3891,6 +6440,235 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!1 &1543187135 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -39727884833418552, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1543187137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1543187135}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &1551707723 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9019606826510674212, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1551707725
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1551707723}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &1567585528
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1567585529}
+  - component: {fileID: 1567585531}
+  - component: {fileID: 1567585530}
+  m_Layer: 6
+  m_Name: Point Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1567585529
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1567585528}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.78, y: 6.53, z: 0.73}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1501097116}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1567585530
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1567585528}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &1567585531
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1567585528}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 2
+  m_Color: {r: 0.85660374, g: 0.7906476, b: 0.36688498, a: 1}
+  m_Intensity: 0.5
+  m_Range: 2
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!1 &1577414527 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -58406019859590102, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1577414529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1577414527}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 2
+  hingeSide: 1
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &1614609761 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9060293808023550257, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
@@ -3917,6 +6695,325 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.3707844, y: 0.054316312, z: 0.00000003117208}
   m_Center: {x: 0.12805784, y: 0, z: 0.000000029802322}
+--- !u!1001 &1641243000
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -264.235
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 8.019
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -59.636
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7141497
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.699993
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -88.853
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_CastShadows
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTracingMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LightProbeUsage
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTraceProcedural
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7a28685194e763242b7a37f2ec9bb9d2, type: 2}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTracingAccelStructBuildFlagsOverride
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Name
+      value: Pen, Paper and Inkpot (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1412827137150407991, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1412827137150407991, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.92
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 3794238303833107148, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: -101910754724655915, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: 2204752466313259587, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: 8894091020657247887, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 679687949}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1152099886}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1152099885}
+  m_SourcePrefab: {fileID: 100100000, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+--- !u!1 &1683480334
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1683480335}
+  - component: {fileID: 1683480337}
+  - component: {fileID: 1683480336}
+  m_Layer: 6
+  m_Name: Point Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1683480335
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683480334}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.78, y: 6.53, z: 0.73}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2111081569}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1683480336
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683480334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &1683480337
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1683480334}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 2
+  m_Color: {r: 0.85660374, g: 0.7906476, b: 0.36688498, a: 1}
+  m_Intensity: 0.5
+  m_Range: 2
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!1 &1707786077 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -79802162905579050, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1707786079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1707786077}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 0}
+  doorCloseClip: {fileID: 0}
+  lockedRattleClip: {fileID: 0}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1001 &1720976618
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4001,6 +7098,7 @@ GameObject:
   - component: {fileID: 1743529991}
   - component: {fileID: 1743529990}
   - component: {fileID: 1743529992}
+  - component: {fileID: 1743529993}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -4063,6 +7161,28 @@ MonoBehaviour:
   dimmedBackground: {fileID: 0}
   dialogText: {fileID: 183444060}
   playerMovement: {fileID: 135857797}
+--- !u!114 &1743529993
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1743529989}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b63f6eca0dd6e144b7bf725d3ef9134, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SchoolDoorManager
+  level1Exterior: {fileID: 0}
+  level2Interior: {fileID: 0}
+  herobrineStalker: {fileID: 701173573}
+  disableStalkerOnEnter: 1
+  doorSlamDelay: 2
+  requireFinalNoteForExit: 1
+  finalNoteCollected: 0
+  OnEnterSchool:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &1744984393
 GameObject:
   m_ObjectHideFlags: 0
@@ -4166,6 +7286,232 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!1 &1764838010 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 858193381473836802, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1764838012
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1764838010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &1799479175 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -4534144851804857470, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1799479177
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1799479175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 1
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1001 &1803063850
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.06
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -297.379
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 7.858
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -67.085
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9998949
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.014495629
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 1.661
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_CastShadows
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTracingMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LightProbeUsage
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTraceProcedural
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7a28685194e763242b7a37f2ec9bb9d2, type: 2}
+    - target: {fileID: -7273765587102819596, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_RayTracingAccelStructBuildFlagsOverride
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Name
+      value: Pen, Paper and Inkpot (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1412827137150407991, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1412827137150407991, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.92
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.76
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852549336988689283, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 3794238303833107148, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: -101910754724655915, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: 2204752466313259587, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    - {fileID: 8894091020657247887, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 812172071}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 194109536}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 194109535}
+  m_SourcePrefab: {fileID: 100100000, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
 --- !u!1 &1870012660
 GameObject:
   m_ObjectHideFlags: 0
@@ -4293,6 +7639,40 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!1 &1929942672 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -1489875627521871354, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1929942674
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1929942672}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &1947843704
 GameObject:
   m_ObjectHideFlags: 0
@@ -4369,6 +7749,40 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1947843704}
   m_CullTransparentMesh: 1
+--- !u!1 &1957293307 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7927266063643937461, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1957293309
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1957293307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 3
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 0}
+  doorCloseClip: {fileID: 0}
+  lockedRattleClip: {fileID: 0}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &2003923724 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
@@ -4409,11 +7823,83 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 3
   noteContent: A faded note...
+  disableNoteOnInteract: 1
+  hideImmediately: 1
+  noteGlow: {fileID: 0}
+  objectToHide: {fileID: 0}
 --- !u!4 &2003923727 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
   m_PrefabInstance: {fileID: 1348546744}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2013329787 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -5641054787763962726, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2013329789
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2013329787}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 3
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
+--- !u!1 &2031433382 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -5033288948180003284, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2031433384
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2031433382}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 3
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 0}
+  doorCloseClip: {fileID: 0}
+  lockedRattleClip: {fileID: 0}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &2049589374
 GameObject:
   m_ObjectHideFlags: 0
@@ -4696,6 +8182,40 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2080800344 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -1894274591817989890, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2080800346
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2080800344}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 1
+  hingeSide: 1
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1 &2087905525
 GameObject:
   m_ObjectHideFlags: 0
@@ -4825,6 +8345,55 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2116574762}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2111081566 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+  m_PrefabInstance: {fileID: 1310017194}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &2111081567
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2111081566}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 4.5674644, y: 5.8441505, z: 1.0236123}
+  m_Center: {x: 2.9047651, y: 2.5655599, z: 0.7057835}
+--- !u!114 &2111081568
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2111081566}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7fc4e74fdad42649bdebc3937760f57, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NoteItem
+  noteID: 5
+  noteContent: A faded note...
+  disableNoteOnInteract: 1
+  hideImmediately: 1
+  noteGlow: {fileID: 0}
+  objectToHide: {fileID: 0}
+--- !u!4 &2111081569 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cae9ffc8fbf3ae34d962229ecf853212, type: 3}
+  m_PrefabInstance: {fileID: 1310017194}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &2116574762 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3482612295741964094, guid: adc92b33505c2934387fec03c9f081b8, type: 3}
@@ -4856,6 +8425,40 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.22173266, y: 0.054316312, z: 0.00000002387813}
   m_Center: {x: 0.053531952, y: 1.7145244e-17, z: 0.0000000036469743}
+--- !u!1 &2147258979 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7987549077515621063, guid: fc71d3f4389dc634385ad5fe48fdbe8e, type: 3}
+  m_PrefabInstance: {fileID: 379356686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2147258981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2147258979}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df82d15e3ccd9374e87f2639b83d188b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
+  doorType: 4
+  hingeSide: 0
+  openAngle: 90
+  openSpeed: 3
+  slamSpeed: 10
+  doorOpenClip: {fileID: 8300000, guid: ea6a1f32cd26dc94fbf755c3f3a36b7e, type: 3}
+  doorCloseClip: {fileID: 8300000, guid: b92af5c64571ffd49afa157fc2c0de1e, type: 3}
+  lockedRattleClip: {fileID: 8300000, guid: 54c9913eb9bbc8b45821d792ae8597a5, type: 3}
+  enterDoorLockedMessage: The school doors are locked. I need to collect all the
+    notes outside first. (Press E)
+  enterDoorPermanentlyLockedMessage: It's slammed shut and won't budge. I'm trapped
+    inside... (Press E)
+  lockedDoorMessage: This door is locked. I need to find another door.
+  exitDoorOutsideLockedMessage: This door is locked. I need to find another door.
+  exitDoorInsideLockedMessage: The exit is locked. (Press E)
+  exitDoorFinalNoteLockedMessage: It's still locked. I need to find the final note
+    inside first. (Press E)
 --- !u!1001 &1787333745789391979
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4991,6 +8594,12 @@ SceneRoots:
   - {fileID: 1787333745789391979}
   - {fileID: 701173570}
   - {fileID: 1127175957}
+  - {fileID: 1310017194}
+  - {fileID: 1641243000}
+  - {fileID: 1361724270}
+  - {fileID: 1123245941}
+  - {fileID: 1803063850}
+  - {fileID: 189231570}
   - {fileID: 629185001}
   - {fileID: 1348546744}
   - {fileID: 139905041}
@@ -5002,4 +8611,5 @@ SceneRoots:
   - {fileID: 1366955776}
   - {fileID: 831173166}
   - {fileID: 379356686}
-  - {fileID: 802999917}
+  - {fileID: 1245965395}
+  - {fileID: 676343596}
