@@ -882,7 +882,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 2
-  noteContent: A faded note...
+  noteContent: '"The ad popped up late at night, only three spots left, apply within
+    the hour or lose your chance forever. They messaged me privately and told me
+    not to ask anyone at my old school. Anyone who rushes you doesn''t want you checking
+    the truth."'
   disableNoteOnInteract: 1
   hideImmediately: 1
   noteGlow: {fileID: 0}
@@ -1089,7 +1092,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 10
-  noteContent: A faded note...
+  noteContent: '"When my money ran dry, the fake legal notices started, threats of
+    arrest unless I paid before midnight. That thing in the hallway isn''t a ghost;
+    it''s what''s left of the last collector who believed his own threats. Always
+    check official sources, don''t panic at scare tactics."'
   disableNoteOnInteract: 1
   hideImmediately: 1
   noteGlow: {fileID: 0}
@@ -1299,7 +1305,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 4
-  noteContent: A faded note...
+  noteContent: '"Free tuition, they promised, yet before the bus even moved, they
+    demanded a processing fee sent to a personal account. I paid once, thinking I
+    was safe, and walked straight through those doors. Real programs never make you
+    pay to claim something free."'
   disableNoteOnInteract: 1
   hideImmediately: 1
   noteGlow: {fileID: 0}
@@ -1327,7 +1336,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
   doorType: 4
-  hingeSide: 0
+  hingeSide: 1
   openAngle: 90
   openSpeed: 3
   slamSpeed: 10
@@ -1382,7 +1391,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 7
-  noteContent: A faded note...
+  noteContent: '"They warned us that telling our families would void our scholarships
+    and ruin our reputations, so we stayed quiet while the bills piled up. Scammers
+    count on shame and silence to keep you trapped. If someone insists on secrecy,
+    tell someone you trust right away."'
   disableNoteOnInteract: 1
   hideImmediately: 1
   noteGlow: {fileID: 0}
@@ -1410,7 +1422,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
   doorType: 4
-  hingeSide: 0
+  hingeSide: 1
   openAngle: 90
   openSpeed: 3
   slamSpeed: 10
@@ -1686,7 +1698,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 9
-  noteContent: A faded note...
+  noteContent: '"If you found this, get back to the gate and don''t let anyone lure
+    you in again. Pause before clicking, verify names and numbers independently,
+    and report fake offers before someone else disappears here. The truth is how
+    we break the cycle."'
   disableNoteOnInteract: 1
   hideImmediately: 1
   noteGlow: {fileID: 0}
@@ -2333,7 +2348,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
   doorType: 4
-  hingeSide: 0
+  hingeSide: 1
   openAngle: 90
   openSpeed: 3
   slamSpeed: 10
@@ -3575,7 +3590,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
   doorType: 4
-  hingeSide: 0
+  hingeSide: 1
   openAngle: 90
   openSpeed: 3
   slamSpeed: 10
@@ -3643,7 +3658,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
   doorType: 4
-  hingeSide: 0
+  hingeSide: 1
   openAngle: 90
   openSpeed: 3
   slamSpeed: 10
@@ -3677,7 +3692,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
   doorType: 4
-  hingeSide: 0
+  hingeSide: 1
   openAngle: 90
   openSpeed: 3
   slamSpeed: 10
@@ -4049,7 +4064,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
   doorType: 4
-  hingeSide: 0
+  hingeSide: 1
   openAngle: 90
   openSpeed: 3
   slamSpeed: 10
@@ -4923,7 +4938,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 6
-  noteContent: A faded note...
+  noteContent: '"On day one they took our phones, student IDs, and even asked for
+    our account codes to register our stipends. By nightfall, our names were on loans
+    we never signed for. No real school ever asks for your passwords or verification
+    codes."'
   disableNoteOnInteract: 1
   hideImmediately: 1
   noteGlow: {fileID: 0}
@@ -6303,7 +6321,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 8
-  noteContent: A faded note...
+  noteContent: '"Every week I tried to leave, they claimed one last payment would
+    clear my file and unlock my transcript. I paid once, twice, three times, and
+    the balance only doubled. When someone keeps moving the goalpost for your release,
+    stop paying and walk away."'
   disableNoteOnInteract: 1
   hideImmediately: 1
   noteGlow: {fileID: 0}
@@ -6458,7 +6479,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
   doorType: 4
-  hingeSide: 0
+  hingeSide: 1
   openAngle: 90
   openSpeed: 3
   slamSpeed: 10
@@ -6492,7 +6513,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
   doorType: 4
-  hingeSide: 0
+  hingeSide: 1
   openAngle: 90
   openSpeed: 3
   slamSpeed: 10
@@ -6998,7 +7019,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
   doorType: 4
-  hingeSide: 0
+  hingeSide: 1
   openAngle: 90
   openSpeed: 3
   slamSpeed: 10
@@ -7657,7 +7678,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
   doorType: 4
-  hingeSide: 0
+  hingeSide: 1
   openAngle: 90
   openSpeed: 3
   slamSpeed: 10
@@ -7822,7 +7843,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 3
-  noteContent: A faded note...
+  noteContent: '"Their website looked real, full of smiling students and glowing
+    reviews, until I saw the address was missing a letter and every account praising
+    them was made the same week. I didn''t notice the stolen photos until I stood
+    at this empty gate."'
   disableNoteOnInteract: 1
   hideImmediately: 1
   noteGlow: {fileID: 0}
@@ -8384,7 +8408,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoteItem
   noteID: 5
-  noteContent: A faded note...
+  noteContent: '"It wasn''t a school. It was a debt trap. Every uniform, every meal,
+    every textbook came with fees buried in tiny fine print nobody read out loud.
+    The principal said we couldn''t leave until every cent was paid, always read
+    every line before you sign."'
   disableNoteOnInteract: 1
   hideImmediately: 1
   noteGlow: {fileID: 0}
@@ -8443,7 +8470,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProceduralDoor
   doorType: 4
-  hingeSide: 0
+  hingeSide: 1
   openAngle: 90
   openSpeed: 3
   slamSpeed: 10
